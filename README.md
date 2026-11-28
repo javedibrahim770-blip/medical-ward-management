@@ -19,3 +19,10 @@ See .env.example for the required configuration variables.
 ## Local Setup
 1. Backend: cd backend -> npm install -> npm run dev
 2. Frontend: cd frontend -> npm install -> npm run dev
+## Screenshots
+### Login Screen
+![Login Screen](screenshots/1-login.png)
+### Ward Dashboard & Treatment Chart
+![Ward Dashboard & Treatment Chart](screenshots/2-dashboard.png)
+### Smart Handover AI Assistant
+![Smart Handover AI Assistant](screenshots/3-ai-assistant.png)
