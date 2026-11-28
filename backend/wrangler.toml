@@ -1,0 +1,14 @@
+name = "kech-ward-backend"
+main = "src/index.ts"
+compatibility_date = "2026-11-27"
+compatibility_flags = ["nodejs_compat"]
+
+# Optional: enables Cloudflare Workers AI for /api/ai/ward-summary.
+# Locally the binding is absent and the route returns a rule-based summary.
+[ai]
+binding = "AI"
+
+[vars]
+# Comma-separated extra frontend origins. The Pages project domain and all
+# its preview URLs, plus local Vite origins, are allowed in src/index.ts.
+CORS_ORIGIN = "https://f9aadde9.kech-ward-frontend.pages.dev"
